@@ -29,10 +29,9 @@ An article was published in the MDW Atlas project that you can read here:
 ~mdw.art/atlas/goingwiththeflow~
 [Compost Your Internet]
 ~compostyourinternet.com~
+This project was a solar server that ran from my house and took data measured at Dirt Wain, a composting company in Fort Wayne, IN, to generate online art pieces. This website is a snapshot of the last day it ran, including the compost measurements and the state the solar server on that final day.
 
 <CompostYourInternet>
-
-This project was a solar server that ran from my house and took data measured at Dirt Wain, a composting company in Fort Wayne, IN, to generate online art pieces. This website is a snapshot of the last day it ran, including the compost measurements and the state the solar server on that final day.
 
 [Thoughts]
 #Playdate/Mobile Textgame Engine Ideas - 2/7/25#
