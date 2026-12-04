@@ -12,7 +12,9 @@ Currently, this site is being hosted with no backend, so the text file is being 
 
 <CornholeKurt>
 
-Cornhole is a game I'm working on for the Playdate, the little yellow handheld console with a crank. Follow along here for updates on where it's at. Currently I'm focused on writing dialogue for the story mode.
+Cornhole is a game I'm working on for the Playdate, the little yellow handheld console with a crank. It will tell the story of a college kid going back to family reunions from year to year.  As you play against your family members, you'll catch up on family drama, and talk about your previous year at school through dialogue choices.  Watch as family members grow closer or further apart, and how a queer person relates to a family that doesn't see them for who they are.
+
+Follow along here for updates on where it's at. Currently I'm focused on writing dialogue for the story mode.
 
 <CornholeBag>
 
