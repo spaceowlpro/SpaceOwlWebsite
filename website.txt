@@ -15,6 +15,7 @@ Currently, this site is being hosted with no backend, so the text file is being 
 Cornhole is a game I'm working on for the Playdate, the little yellow handheld console with a crank. Follow along here for updates on where it's at. Currently I'm focused on writing dialogue for the story mode.
 
 <CornholeBag>
+
 You can play through dialogue for the game as I write it here:
 ~spaceowlproductions.com/inkPlayer.html~
 
@@ -31,7 +32,8 @@ An article was published in the MDW Atlas project that you can read here:
 
 <CompostYourInternet>
 
-This is a solar server that runs from my house and takes data measured at Dirt Wain, a composting company in Fort Wayne, IN, to generate online art pieces.
+This project was a solar server that ran from my house and took data measured at Dirt Wain, a composting company in Fort Wayne, IN, to generate online art pieces. This website is a snapshot of the last day it ran, including the compost measurements and the state the solar server on that final day.
+
 [Thoughts]
 #Playdate/Mobile Textgame Engine Ideas - 2/7/25#
 I've been pondering a way to build a simple textbased game engine that has many limitations on gameplay so that it is relatively easy to write with as a game writer, or even just someone curious in making games and wants to start with something simple but engaging. It is heavily inspired by the Bitsy gamemaker. Initially, I imagined it as being a text input type of engine like a lot of classic text adventures and MUD interfaces, but now I'm thinking about something entirely different...
